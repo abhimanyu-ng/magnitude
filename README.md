@@ -86,4 +86,6 @@ No. Streaming model weights from your SSD is strictly read-only, so it causes ze
 
 ### Is it free and private?
 
+Testing line
+
 Yes. Magnitude is 100% free and open source under Apache 2.0. Prompts, files, and models stay on your machine, with no token costs, API keys, or internet connection needed once a model is downloaded.
